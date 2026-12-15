@@ -1,3 +1,5 @@
 # odin-recipes
 
-recipe website showcasing newly equipped html skills
+Recipe website showcasing newly equipped html skills
+
+Includes Thai Tea, Green Thai Tea, and Horchata recipe
